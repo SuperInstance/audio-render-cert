@@ -10,15 +10,14 @@ use audio_render_cert::{
     velocity_band_cells, ze_down_round, ze_up, FIXTURE_NAME,
 };
 
-const PRE_SHA: &str = "ca767942d4673e28a22d62290984e4ba7ea17fe64b25431c12b3cfb129b676a3";
+const PRE_SHA: &str = "440b002e37ff7f631f734a67cdc7c94f11cfe4c2baca03ee10dd9309c8996269";
 
 fn crate_dir() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR"))
 }
 
 fn tmp_path(name: &str) -> PathBuf {
-    let dir = std::env::var("TMPDIR").unwrap_or_else(|_| "/home/proart/tmp".into());
-    PathBuf::from(dir).join(name)
+    std::env::temp_dir().join(name)
 }
 
 fn python_dump(cmd: &str, out: &PathBuf) {
