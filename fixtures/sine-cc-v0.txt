@@ -1,0 +1,11 @@
+name: sine-cc-v0
+sample_rate_hz: 8000
+samples: 256
+channels: 1
+format: i16-le
+midi_note: 69
+frequency_hz: 440
+velocity7: 100
+scale: M2-115 Min-Center-Max 7 to 16
+partials: 1x 2x 3x
+ternary_weights: +1 -1 +1

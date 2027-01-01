@@ -1,0 +1,130 @@
+ROOTGATE audio-render-cert msrv=1.86.0 feat=none src=/home/proart/tmp/wt-grok9-audio-render/breakthroughs/rnd/audio-render-cert
+--- prereg sidecars
+PRE-REGISTRATION.md: OK
+--- prereg md hashes
+ca767942d4673e28a22d62290984e4ba7ea17fe64b25431c12b3cfb129b676a3  PRE-REGISTRATION.md
+=== stable_test
+   Compiling honest-core v0.1.1
+   Compiling interval-core v0.1.4
+   Compiling fidelity-cert v0.1.1
+   Compiling tick-tape v0.1.1
+   Compiling actor-clocks v0.1.1
+   Compiling bvh-canon v0.1.1
+   Compiling motion-replay-cert v0.1.1
+   Compiling dyadic-exact v0.2.0
+   Compiling pose-band-cert v0.1.1
+   Compiling deterministic-transcendental v0.1.2
+   Compiling ternary-engine-q32 v0.3.0
+   Compiling bitplane-ternary v0.1.1
+   Compiling audio-render-cert v0.1.0 (/home/proart/tmp/rootgate/audio-render-cert)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.33s
+     Running unittests src/lib.rs (target/debug/deps/audio_render_cert-a84250be9f84f5af)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/audio-render-cert.rs (target/debug/deps/audio_render_cert-0806cbfc74db6a00)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kill.rs (target/debug/deps/kill-11fbeb3844cdcf85)
+
+running 10 tests
+test crate_maps_match_direct_oracle_spot ... ok
+test k5_naive_translator_disagrees_above_center ... ok
+test k6_table9_inconsistency_kept ... ok
+test pre_registration_hash_is_frozen ... ok
+test k7_pose_band_cells ... ok
+test k8_ternary_parity ... ok
+test k1_two_renders_digest_stable ... ok
+test k3_seven_bit_battery_matches_oracle ... ok
+test k2_planted_perturbation_localizes ... ok
+test k4_sixteen_bit_exhaustive_matches_oracle ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.11s
+
+   Doc-tests audio_render_cert
+
+running 2 tests
+test src/lib.rs - ReadmeDoctests (line 69) ... ok
+test src/lib.rs - (line 11) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.34s
+
+stable_test_EXIT=0
+=== msrv_test
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+   Compiling honest-core v0.1.1
+   Compiling interval-core v0.1.4
+   Compiling fidelity-cert v0.1.1
+   Compiling tick-tape v0.1.1
+   Compiling actor-clocks v0.1.1
+   Compiling bvh-canon v0.1.1
+   Compiling motion-replay-cert v0.1.1
+   Compiling pose-band-cert v0.1.1
+   Compiling deterministic-transcendental v0.1.2
+   Compiling bitplane-ternary v0.1.1
+   Compiling dyadic-exact v0.2.0
+   Compiling ternary-engine-q32 v0.3.0
+   Compiling audio-render-cert v0.1.0 (/home/proart/tmp/rootgate/audio-render-cert)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 7.97s
+     Running unittests src/lib.rs (target/debug/deps/audio_render_cert-944a2be75f944792)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/audio-render-cert.rs (target/debug/deps/audio_render_cert-a7c3df5eba1826f7)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kill.rs (target/debug/deps/kill-2b39407933874ca7)
+
+running 10 tests
+test crate_maps_match_direct_oracle_spot ... ok
+test k5_naive_translator_disagrees_above_center ... ok
+test k6_table9_inconsistency_kept ... ok
+test k7_pose_band_cells ... ok
+test pre_registration_hash_is_frozen ... ok
+test k8_ternary_parity ... ok
+test k1_two_renders_digest_stable ... ok
+test k3_seven_bit_battery_matches_oracle ... ok
+test k2_planted_perturbation_localizes ... ok
+test k4_sixteen_bit_exhaustive_matches_oracle ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.08s
+
+   Doc-tests audio_render_cert
+
+running 2 tests
+test src/lib.rs - ReadmeDoctests (line 69) ... ok
+test src/lib.rs - (line 11) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.50s
+
+msrv_test_EXIT=0
+=== clippy1101
+    Checking honest-core v0.1.1
+    Checking interval-core v0.1.4
+    Checking fidelity-cert v0.1.1
+    Checking actor-clocks v0.1.1
+    Checking tick-tape v0.1.1
+    Checking bvh-canon v0.1.1
+    Checking motion-replay-cert v0.1.1
+    Checking bitplane-ternary v0.1.1
+    Checking pose-band-cert v0.1.1
+    Checking deterministic-transcendental v0.1.2
+    Checking dyadic-exact v0.2.0
+    Checking ternary-engine-q32 v0.3.0
+    Checking audio-render-cert v0.1.0 (/home/proart/tmp/rootgate/audio-render-cert)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.14s
+clippy1101_EXIT=0
+=== fmt
+fmt_EXIT=0
+SUMMARY audio-render-cert feat=none stable=0 msrv=0 clippy=0 fmt=0 prereg=0
